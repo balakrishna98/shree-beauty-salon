@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import PageHeader from "@/components/shared/PageHeader";
 import AppointmentForm from "@/components/booking/AppointmentForm";
-import { business } from "@/data/business";
 import { routes } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -17,7 +16,7 @@ export default function AppointmentPage() {
       <PageHeader
         eyebrow="Booking"
         title="Request an Appointment"
-        subtitle={`${business.appointmentPolicy}. Build your request below and send it to ${business.contactPerson} for confirmation.`}
+        subtitle="Select your preferred services, date and time to request an appointment."
       />
       <section aria-label="Appointment request form" className="bg-ivory py-10 sm:py-14">
         <div className="mx-auto max-w-4xl px-4">

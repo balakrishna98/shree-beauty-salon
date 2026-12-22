@@ -126,7 +126,6 @@ export default async function Footer() {
               <MapPin aria-hidden="true" size={15} className="mt-0.5 text-champagne" />
               <span>{addressOneLine}</span>
             </li>
-            <li className="text-champagne">{business.appointmentPolicy}</li>
           </ul>
           <div className="mt-5 flex items-center gap-3">
             <a

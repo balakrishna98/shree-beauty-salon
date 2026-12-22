@@ -48,9 +48,6 @@ export default function PriceListPage() {
               {business.address.region} • {business.phoneDisplay} •{" "}
               {business.email}
             </p>
-            <p className="text-xs font-medium text-burgundy">
-              {business.appointmentPolicy}
-            </p>
           </header>
 
           {serviceCategories.map((category) => (
@@ -91,7 +88,7 @@ export default function PriceListPage() {
           <footer className="mt-8 border-t border-gold/40 pt-4 text-xs text-muted">
             <p>{pricingDisclaimer}</p>
             <p className="mt-1">
-              {business.appointmentPolicy}. Contact {business.contactPerson} at{" "}
+              Contact {business.contactPerson} at{" "}
               {business.phoneDisplay} to book.
             </p>
           </footer>

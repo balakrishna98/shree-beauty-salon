@@ -654,8 +654,7 @@ export default function AppointmentForm() {
       ) : null}
 
       <p className="rounded-2xl border border-gold/50 bg-white px-4 py-3 text-sm text-burgundy">
-        Your appointment will be confirmed by {business.contactPerson} based on
-        availability. {business.appointmentPolicy}.
+        Shilpa will confirm your appointment based on availability.
       </p>
 
       <div className="flex items-center justify-between gap-3">

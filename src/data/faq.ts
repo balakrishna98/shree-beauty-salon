@@ -4,7 +4,7 @@ export const faqEntries: readonly FaqEntry[] = [
   {
     question: "Do I need an appointment?",
     answer:
-      "Yes. Shree Beauty Salon operates by appointment only.",
+      "Yes. Please call or use the online form to request an appointment with Shilpa.",
   },
   {
     question: "How can I request an appointment?",

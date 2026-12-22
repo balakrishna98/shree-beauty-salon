@@ -25,7 +25,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="We'd Love to Hear From You"
         title="Contact Us"
-        subtitle={`${business.appointmentPolicy} — reach ${business.contactPerson} to schedule your visit.`}
+        subtitle={`Reach ${business.contactPerson} to schedule your visit.`}
       />
 
       <section aria-labelledby="contact-details" className="relative overflow-hidden bg-ivory py-12 sm:py-16">
@@ -53,16 +53,13 @@ export default function ContactPage() {
                   {business.email}
                 </a>
               </li>
-              <li className="flex items-start gap-3">
+              <li className="flex items-center gap-3">
                 <MapPin aria-hidden="true" size={18} className="mt-1 text-primary" />
                 <span className="text-base text-ink">
                   {business.address.street}
                   <br />
                   {business.address.city}, {business.address.region}
                 </span>
-              </li>
-              <li className="rounded-full border border-champagne bg-softpink/50 px-4 py-1.5 text-sm font-medium text-burgundy">
-                {business.appointmentPolicy}
               </li>
             </ul>
 

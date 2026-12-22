@@ -114,8 +114,7 @@ export default function AboutPage() {
             </div>
 
             <p className="rounded-2xl border border-gold/50 bg-white px-4 py-3 text-sm text-burgundy">
-              {business.appointmentPolicy}. Contact {business.contactPerson} to
-              schedule your next appointment.
+              Contact {business.contactPerson} to schedule your next appointment.
             </p>
 
             <div className="flex flex-wrap gap-3">

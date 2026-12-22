@@ -90,10 +90,6 @@ export default function Hero() {
           >
             <li className="flex items-center gap-2">
               <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-gold" />
-              {business.appointmentPolicy}
-            </li>
-            <li className="flex items-center gap-2">
-              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-gold" />
               {business.cityLine}
             </li>
           </motion.ul>

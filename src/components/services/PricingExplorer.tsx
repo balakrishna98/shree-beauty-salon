@@ -339,9 +339,6 @@ export default function PricingExplorer({
 
       <div className="rounded-2xl border border-champagne bg-softpink/40 px-5 py-4 text-sm text-burgundy">
         <p>{pricingDisclaimer}</p>
-        <p className="mt-1 font-medium">
-          The salon operates strictly by appointment only.
-        </p>
       </div>
 
       {/* Photo lightbox */}
