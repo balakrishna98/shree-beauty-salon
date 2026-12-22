@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240" role="img" aria-label="Shree Beauty Salon logo">
+
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E8C985"/><stop offset="1" stop-color="#C49A46"/>
+  </linearGradient>
+  <linearGradient id="hair" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#4A2F38"/><stop offset="1" stop-color="#2B1A21"/>
+  </linearGradient>
+  <linearGradient id="hair2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3A242B"/><stop offset="1" stop-color="#1F1218"/>
+  </linearGradient>
+  <linearGradient id="caramel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#C08A57"/><stop offset="1" stop-color="#8F5F38"/>
+  </linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#F9EBE0"/><stop offset="1" stop-color="#EFD9C9"/>
+  </linearGradient>
+  <radialGradient id="blushbg" cx="50%" cy="35%" r="80%">
+    <stop offset="0" stop-color="#FFFCF9"/><stop offset="55%" stop-color="#FFF5F7"/><stop offset="100%" stop-color="#FCE4EC"/>
+  </radialGradient>
+  <radialGradient id="peonyp" cx="50%" cy="42%" r="60%">
+    <stop offset="0" stop-color="#FCE4EC"/><stop offset="55%" stop-color="#F48FB1"/><stop offset="100%" stop-color="#D41467"/>
+  </radialGradient>
+  <radialGradient id="peonyd" cx="50%" cy="42%" r="60%">
+    <stop offset="0" stop-color="#FCE4EC"/><stop offset="55%" stop-color="#E8467F"/><stop offset="100%" stop-color="#B50950"/>
+  </radialGradient>
+</defs>
+<circle cx="60" cy="62" r="54" fill="#FFFCF9"/>
+<circle cx="60" cy="62" r="54" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+<circle cx="60" cy="62" r="49" fill="none" stroke="#C49A46" stroke-width="0.8" stroke-dasharray="2 4"/>
+<path d="M47 15l4.4 8.4L60 17l8.6 6.4L73 15" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="47" cy="15" r="2.4" fill="#C49A46"/><circle cx="60" cy="16.4" r="2" fill="#C49A46"/><circle cx="73" cy="15" r="2.4" fill="#C49A46"/>
+<path d="M44 62c8-14 8-24 16-29 2-1.2 3.4 1 2.2 3.2-3 5-2.6 9.6 0.8 13 3-2.2 4.2-6.4 5.4-11.4 0.6-2.6 3.4-2.2 4 0.4 2.2 8.8-1.2 16.8-6.8 24-4.2 5.4-7.6 12.6-5.6 20.2 0.6 2.3-2.5 3.8-3.8 1.7-5.5-8.8-7.2-18.6-13-26.2z" fill="url(#peonyp)"/>
+<path d="M52 62c6 5 8.4 13.4 7 22-0.4 2.9-3.3 13-1.7 21.4" fill="none" stroke="#B50950" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M70 63c3.8 7.2 4.3 16 1.3 23.6" fill="none" stroke="#870B3D" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+<path d="M46 82c6.7-3.4 14.7-2.6 20.2 2.5" fill="none" stroke="#291B22" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M70.6 92.6c3.4 2.6 5 6.3 4.6 10.5" fill="none" stroke="#291B22" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M47 105c-6.2-3.7-14.6-3.4-20 1.3" fill="none" stroke="#291B22" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
