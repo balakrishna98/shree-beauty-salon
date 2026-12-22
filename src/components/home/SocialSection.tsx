@@ -2,7 +2,7 @@ import {  } from "lucide-react";
 import { FacebookIcon, InstagramIcon } from "@/components/shared/SocialIcons";
 import SectionHeading from "@/components/shared/SectionHeading";
 import Button from "@/components/ui/Button";
-import { business, externalLinkProps } from "@/data/business";
+import { business } from "@/data/business";
 
 export default function SocialSection() {
   return (
@@ -26,17 +26,7 @@ export default function SocialSection() {
             View Our Facebook Page
           </Button>
         </div>
-        <p className="mt-6 text-center text-xs text-muted">
-          External profiles open in a new tab (
-          <a href={business.socials.instagram.url} {...externalLinkProps} className="underline underline-offset-4">
-            Instagram
-          </a>
-          ,{" "}
-          <a href={business.socials.facebook.url} {...externalLinkProps} className="underline underline-offset-4">
-            Facebook
-          </a>
-          ).
-        </p>
+
       </div>
     </section>
   );
