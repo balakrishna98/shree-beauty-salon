@@ -97,8 +97,8 @@ export default function Header() {
               <span className="font-script text-xl leading-none text-primary sm:text-2xl lg:text-3xl">
                 Shree
               </span>
-              {/* "BEAUTY SALON LLC" — black serif small caps */}
-              <span className="font-display text-[9px] font-semibold uppercase tracking-[0.20em] text-ink sm:text-[10px] lg:text-[11px]">
+              {/* "BEAUTY SALON LLC" — always at least 10px */}
+              <span className="font-display text-[10px] font-semibold uppercase tracking-[0.15em] text-ink sm:tracking-[0.20em] lg:text-[11px]">
                 Beauty Salon LLC
               </span>
             </span>
