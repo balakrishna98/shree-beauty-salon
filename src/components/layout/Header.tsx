@@ -174,34 +174,36 @@ export default function Header() {
         hidden={!menuOpen}
         className="fixed inset-x-0 bottom-0 top-[104px] z-40 overflow-y-auto bg-ivory/98 backdrop-blur lg:hidden"
       >
-        <nav aria-label="Mobile navigation" className="px-6 pt-6">
-          {/* Logo repeated in drawer header */}
-          <div className="mb-6 flex items-center gap-3 border-b border-gold/20 pb-6">
-            <ShreeLogo />
-            <span className="flex flex-col leading-tight">
-              <span className="font-script text-2xl text-primary">Shree</span>
-              <span className="font-display text-[10px] font-semibold uppercase tracking-[0.20em] text-ink">
-                Beauty Salon LLC
-              </span>
-            </span>
-          </div>
-
+        <nav aria-label="Mobile navigation" className="px-6 pt-4">
           <ul className="flex flex-col divide-y divide-gold/20">
-            {mainNavLinks.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  onClick={() => setMenuOpen(false)}
-                  className="flex min-h-14 items-center font-display text-lg text-ink hover:text-primary"
-                >
-                  {link.label}
-                </Link>
-              </li>
-            ))}
+            {mainNavLinks.map((link) => {
+              const active =
+                link.href === "/"
+                  ? pathname === "/"
+                  : pathname.startsWith(link.href);
+              return (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    onClick={() => setMenuOpen(false)}
+                    aria-current={active ? "page" : undefined}
+                    className={`flex min-h-14 items-center font-display text-lg transition-colors ${
+                      active ? "font-semibold text-primary" : "text-ink hover:text-primary"
+                    }`}
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
 
           <div className="mt-8 flex flex-col gap-3 pb-10">
-            <Button href="/appointment" size="lg" className="w-full">
+            <Button
+              href="/appointment"
+              size="lg"
+              className="w-full !bg-primary !text-white hover:!bg-primary/90"
+            >
               Book Appointment
             </Button>
             <Button
