@@ -17,7 +17,7 @@ const photoOverrides: Record<string, PhotoKey> = {
   threading: "threading",
   waxing: "waxing",
   facials: "facial",
-  "makeup-hair": "bridal",
+  "makeup-hair": "bridal-makeup-service",
   "mens-haircuts": "mens",
   tinting: "tinting",
 };

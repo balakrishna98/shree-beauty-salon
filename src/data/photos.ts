@@ -28,7 +28,8 @@ export type PhotoKey =
   | "massage"
   | "bridal"
   | "updo"
-  | "saree";
+  | "saree"
+  | "bridal-makeup-service";
 
 export type PhotoEntry = {
   key: PhotoKey;
@@ -174,6 +175,14 @@ export const photos: Record<PhotoKey, PhotoEntry> = {
     src: "/images/shree-ai/saree.webp",
     alt: "AI-generated style inspiration: perfectly draped deep magenta silk saree with gold zari border and bangles",
     caption: "Saree Draping",
+    width: 800,
+    height: 800,
+  },
+  "bridal-makeup-service": {
+    key: "bridal-makeup-service",
+    src: "/images/shree-ai/bridal-makeup-service.webp",
+    alt: "AI-generated style inspiration: Indian bride receiving professional makeup with brush near face, elegant traditional jewelry and soft pink surroundings",
+    caption: "Bridal Makeup Service",
     width: 800,
     height: 800,
   },
