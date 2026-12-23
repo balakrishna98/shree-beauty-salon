@@ -25,7 +25,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="We'd Love to Hear From You"
         title="Contact Us"
-        subtitle={`Reach ${business.contactPerson} to schedule your visit.`}
+        subtitle="Get in touch with us to schedule your visit."
       />
 
       <section aria-labelledby="contact-details" className="relative overflow-hidden bg-ivory py-12 sm:py-16">
@@ -36,8 +36,7 @@ export default function ContactPage() {
               {business.name}
             </h2>
             <p className="text-base text-muted">
-              Contact {business.contactPerson} — we return messages as soon as
-              the salon schedule allows.
+              We're here to help with appointments and inquiries.
             </p>
 
             <ul className="flex flex-col gap-4 rounded-3xl border border-gold/45 bg-white p-6 shadow-cardpink">
