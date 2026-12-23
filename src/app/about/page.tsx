@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { CalendarCheck, Phone, Sparkles } from "lucide-react";
+import { CalendarCheck, Sparkles } from "lucide-react";
 import PageHeader from "@/components/shared/PageHeader";
 import Button from "@/components/ui/Button";
 import { CornerFlorals, Peony, LeafSprig, GoldArc } from "@/components/shared/floral";
-import { business, contactLinks } from "@/data/business";
+import { business } from "@/data/business";
 import { photos } from "@/data/photos";
 import { routes } from "@/lib/site";
 
@@ -113,14 +113,9 @@ export default function AboutPage() {
               </ul>
             </div>
 
-            <p className="rounded-2xl border border-gold/50 bg-white px-4 py-3 text-sm text-burgundy">
-              Contact {business.contactPerson} to schedule your next appointment.
-            </p>
-
             <div className="flex flex-wrap gap-3">
-              <Button href={contactLinks.phone} size="lg">
-                <Phone aria-hidden="true" size={17} />
-                Contact {business.contactPerson}
+              <Button href={routes.contact} size="lg">
+                Contact Us
               </Button>
               <Button href={routes.services} variant="outline" size="lg">
                 Explore Services
