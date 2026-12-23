@@ -42,9 +42,34 @@ export default function Hero() {
         className="pointer-events-none absolute -right-8 top-8 opacity-50"
       />
 
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:py-20 lg:grid-cols-2 lg:gap-6 lg:py-24">
-        {/* Text column */}
-        <motion.div className="relative z-10 flex flex-col items-start gap-6 bg-ivory/80 py-6 lg:bg-transparent lg:py-0">
+      <div className="mx-auto grid max-w-6xl items-center gap-6 px-4 py-10 sm:py-16 lg:grid-cols-2 lg:gap-6 lg:py-24">
+
+        {/* Photo column — first on mobile, second on desktop */}
+        <motion.div
+          {...fade(0.1)}
+          className="relative mx-auto w-full max-w-sm lg:order-2 lg:max-w-none"
+        >
+          <div className="absolute inset-0 -rotate-2 rounded-[2.5rem] border border-gold/40 bg-white/40" />
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[2.5rem] border border-gold/50 shadow-softpink sm:aspect-[4/4] lg:aspect-4/5">
+            <Image
+              src={heroPhoto.src}
+              alt={heroPhoto.alt}
+              fill
+              priority
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover object-top"
+            />
+          </div>
+          <GoldArc className="pointer-events-none absolute -bottom-4 -left-6 h-24 w-64 opacity-70" />
+          <Peony
+            size={92}
+            palette="pink"
+            className="pointer-events-none absolute -bottom-8 -right-6 opacity-90"
+          />
+        </motion.div>
+
+        {/* Text column — second on mobile, first on desktop */}
+        <motion.div className="relative z-10 flex flex-col items-start gap-5 lg:order-1">
           <motion.p
             {...fade(0)}
             className="inline-flex items-center gap-2 rounded-full border border-gold/50 bg-white/70 px-4 py-1.5 text-[11px] font-medium uppercase tracking-[0.22em] text-primary sm:text-xs"
@@ -55,7 +80,7 @@ export default function Hero() {
 
           <motion.h1
             id="hero-heading"
-            {...fade(0.1)}
+            {...fade(0.15)}
             className="font-display text-4xl leading-tight text-ink sm:text-5xl lg:text-6xl"
           >
             Where Beauty
@@ -65,7 +90,7 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p
-            {...fade(0.2)}
+            {...fade(0.25)}
             className="max-w-xl text-base leading-relaxed text-muted"
           >
             From beautiful haircuts and vibrant color to refreshing facials and
@@ -73,7 +98,7 @@ export default function Hero() {
             {business.shortName}.
           </motion.p>
 
-          <motion.div {...fade(0.3)} className="flex flex-wrap gap-3">
+          <motion.div {...fade(0.35)} className="flex flex-wrap gap-3">
             <Button href="/appointment" size="lg">
               <CalendarCheck aria-hidden="true" size={18} />
               Book Appointment
@@ -92,30 +117,6 @@ export default function Hero() {
               {business.cityLine}
             </li>
           </motion.ul>
-        </motion.div>
-
-        {/* Photo column */}
-        <motion.div
-          {...fade(0.15)}
-          className="relative mx-auto w-full max-w-md lg:max-w-none"
-        >
-          <div className="absolute inset-0 -rotate-2 rounded-[2.5rem] border border-gold/40 bg-white/40" />
-          <div className="relative aspect-4/5 overflow-hidden rounded-[2.5rem] border border-gold/50 shadow-softpink">
-            <Image
-              src={heroPhoto.src}
-              alt={heroPhoto.alt}
-              fill
-              priority
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover object-top"
-            />
-          </div>
-          <GoldArc className="pointer-events-none absolute -bottom-4 -left-6 h-24 w-64 opacity-70" />
-          <Peony
-            size={92}
-            palette="pink"
-            className="pointer-events-none absolute -bottom-8 -right-6 opacity-90"
-          />
         </motion.div>
       </div>
     </section>
