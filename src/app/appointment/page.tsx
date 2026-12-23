@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import PageHeader from "@/components/shared/PageHeader";
-import AppointmentForm from "@/components/booking/AppointmentForm";
+import BookingFormLoader from "@/components/booking/BookingFormLoader";
 import { routes } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Request Appointment",
+  title: "Book an Appointment",
   description:
-    "Request an appointment at Shree Beauty Salon in Charlotte, NC. Select services, pick a preferred date and time, and send your request to Shilpa by text, email or phone.",
+    "Book an appointment at Shree Beauty Salon in Charlotte, NC. Choose your preferred date, time and service — our team will confirm within 30 minutes.",
   alternates: { canonical: routes.appointment },
 };
 
@@ -15,12 +15,12 @@ export default function AppointmentPage() {
     <>
       <PageHeader
         eyebrow="Booking"
-        title="Request an Appointment"
-        subtitle="Select your preferred services, date and time to request an appointment."
+        title="Book an Appointment"
+        subtitle="Choose your preferred date and time."
       />
-      <section aria-label="Appointment request form" className="bg-ivory py-10 sm:py-14">
-        <div className="mx-auto max-w-4xl px-4">
-          <AppointmentForm />
+      <section aria-label="Appointment booking" className="bg-ivory py-10 sm:py-12">
+        <div className="mx-auto max-w-lg px-4">
+          <BookingFormLoader />
         </div>
       </section>
     </>
