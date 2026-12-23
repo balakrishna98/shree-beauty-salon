@@ -56,13 +56,12 @@ export default function Hero() {
           <motion.h1
             id="hero-heading"
             {...fade(0.1)}
-            className="font-display text-4xl leading-[1.1] text-ink sm:text-5xl lg:text-6xl"
+            className="font-display text-4xl leading-tight text-ink sm:text-5xl lg:text-6xl"
           >
-            Where the
-            <span className="block font-script text-5xl leading-[1.15] text-primary sm:text-6xl lg:text-7xl">
-              Beauty
+            Where Beauty
+            <span className="block font-script text-5xl leading-[1.2] text-primary sm:text-6xl lg:text-7xl">
+              Begins
             </span>
-            Begins
           </motion.h1>
 
           <motion.p
